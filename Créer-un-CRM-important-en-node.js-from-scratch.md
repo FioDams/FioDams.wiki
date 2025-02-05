@@ -1,4 +1,4 @@
-Non, il ne serait pas sage de créer un gros CRM en Node.js sans ces éléments. Voici pourquoi :
+Il ne serait pas sage de créer un gros CRM en Node.js sans ces éléments. Voici pourquoi :
 
 1. Complexité et temps de développement :
 Développer un CRM robuste sans ces composants essentiels nécessiterait beaucoup plus de temps et d'efforts. Vous passeriez une grande partie de votre temps à réinventer des solutions pour des problèmes déjà résolus.
