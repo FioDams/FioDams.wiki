@@ -1,5 +1,3 @@
-## que doit contenir un bon framework web ?
-
 Un bon framework web devrait contenir plusieurs éléments clés pour faciliter le développement d'applications web robustes, évolutives et maintenables. 
 Voici les composants essentiels qu'un bon framework web devrait inclure :
 
