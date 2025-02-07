@@ -3,7 +3,7 @@ Un bon framework web devrait contenir plusieurs éléments clés pour faciliter 
 1. Routage :
 - Gestion des URL et mappage vers les contrôleurs/actions appropriés
 - Support pour les routes paramétrées et les expressions régulières
-- Génération d'URL inversée
+- [[Génération d'URL inversée|Génération-d'URL-inversée]]
 
 2. Gestion des requêtes et réponses HTTP :
 - Parsing des requêtes entrantes (GET, POST, etc.)
