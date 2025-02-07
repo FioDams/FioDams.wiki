@@ -13,3 +13,4 @@ Welcome to the FioDams wiki!
 * [[Les bonnes pratiques de développement web moderne|Bonnes-pratiques-en-développement-web-moderne]]
 * [[Clean Code|Clean-code]]
 * [[SOLID|SOLID]]
+* [[Modèles d'architecture|Modèles-d'architecture-pour-un-CRM]]
