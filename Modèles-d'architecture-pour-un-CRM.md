@@ -1,7 +1,7 @@
 Pour un CRM, plusieurs modèles d'architecture logicielle peuvent être appropriés.  
 Voici quelques-unes des meilleures options à considérer :
 
-1. Architecture en microservices :
+1. Architecture en [[microservices|Architecture-en-microservices]] :
    - Divise le CRM en services indépendants et faiblement couplés
    - Permet une meilleure scalabilité et flexibilité
    - Facilite les déploiements et mises à jour indépendants
