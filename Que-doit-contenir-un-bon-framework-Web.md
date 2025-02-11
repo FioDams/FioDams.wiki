@@ -14,7 +14,7 @@ Un bon framework web devrait contenir plusieurs éléments clés pour faciliter 
 - Séparation claire des responsabilités
 - Facilité d'organisation du code
 
-4. ORM (Object-Relational Mapping) ou couche d'abstraction de base de données :
+4. [[ORM (Object-Relational Mapping)|ORM-Node.js]] ou couche d'abstraction de base de données :
 - Simplification des interactions avec la base de données
 - Support pour différents types de bases de données
 
