@@ -22,7 +22,7 @@ Un bon framework web devrait contenir plusieurs éléments clés pour faciliter 
 - Séparation de la logique et de la présentation
 - Possibilité de réutilisation des composants d'interface
 
-6. Sécurité :
+6. [[Sécurité|Sécuriser-un-projet-web-en-Node.js]] :
 - Protection contre les attaques courantes (XSS, CSRF, injection SQL, etc.)
 - Gestion de l'authentification et de l'autorisation
 - Encryption des données sensibles
