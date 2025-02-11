@@ -35,7 +35,7 @@ Un bon framework web devrait contenir plusieurs éléments clés pour faciliter 
 - Outils pour valider les entrées utilisateur
 - Sanitisation des données
 
-9. Gestion des assets :
+9. [[Gestion des assets|Gestion-des-assets]] :
 - Compilation et minification des ressources statiques (CSS, JavaScript)
 - Gestion des dépendances front-end
 
