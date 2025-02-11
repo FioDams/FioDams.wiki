@@ -18,7 +18,7 @@ Un bon framework web devrait contenir plusieurs éléments clés pour faciliter 
 - Simplification des interactions avec la base de données
 - Support pour différents types de bases de données
 
-5. Système de templates :
+5. [[Système de templates|EJS-Node.js]] :
 - Séparation de la logique et de la présentation
 - Possibilité de réutilisation des composants d'interface
 
