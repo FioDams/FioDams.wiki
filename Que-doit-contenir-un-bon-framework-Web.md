@@ -10,7 +10,7 @@ Un bon framework web devrait contenir plusieurs éléments clés pour faciliter 
 - Gestion des en-têtes HTTP
 - Facilitation de la création de réponses (JSON, HTML, etc.)
 
-3. Modèle MVC (Modèle-Vue-Contrôleur) ou architecture similaire :
+3. [[Modèle MVC (Modèle-Vue-Contrôleur)|Architecture-MVC-avec-Node.js]] ou architecture similaire :
 - Séparation claire des responsabilités
 - Facilité d'organisation du code
 
