@@ -1,6 +1,6 @@
 Les architectures de base les plus répandues pour les frameworks web sont généralement conçues pour organiser efficacement le code, séparer les préoccupations et faciliter le développement et la maintenance des applications web. Voici les architectures les plus courantes :
 
-1. MVC (Modèle-Vue-Contrôleur)
+1. [[MVC (Modèle-Vue-Contrôleur)|Architecture-MVC-avec-Node.js]]
 
 C'est l'une des architectures les plus populaires et anciennes pour les frameworks web.
 
