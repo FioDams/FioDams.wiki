@@ -47,7 +47,7 @@ Un bon framework web devrait contenir plusieurs éléments clés pour faciliter 
 - Support pour les traductions
 - Formatage des dates, nombres, etc. selon les paramètres régionaux
 
-12. Logging et gestion des erreurs :
+12. [[Logging et gestion des erreurs|Gestion-des-erreurs-en-Node.js]] :
 - Enregistrement détaillé des événements et des erreurs
 - Gestion gracieuse des exceptions
 
